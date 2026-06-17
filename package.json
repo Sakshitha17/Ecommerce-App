@@ -1,0 +1,17 @@
+{
+  "name": "t6-ecommerce-product-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Full-stack ecommerce product catalog with React, Express, and MongoDB.",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "npm run build --workspace frontend",
+    "seed": "npm run seed --workspace backend",
+    "start": "npm run start --workspace backend"
+  }
+}
